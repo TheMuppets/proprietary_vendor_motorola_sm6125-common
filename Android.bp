@@ -3357,7 +3357,7 @@ cc_prebuilt_library_shared {
                 "libbinder",
                 "libhal_dbg",
                 "libion",
-                "android.frameworks.displayservice@1.0",
+                "lineage.frameworks.displayservice@1.0",
                 "android.hidl.base@1.0",
                 "libhidlbase",
                 "libhidltransport",
